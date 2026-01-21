@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>krista</title>
+</head>
+<body>
+<h1>Aws Textract - Extension</h1>
+<p>This extension connects to <b>Aws Textract</b> and performs various operations</p>
+
+<h2>Connecting to Aws Textract</h2>
+<li> Steps for connection </li>
+<ol>
+
+    <li>
+        <b>Access Keys</b>:<br>
+        Access keys consist of two parts: an access key ID (for example, AKIAIOSFODNN7EXAMPLE) and a secret access key (for example, wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY). Like a user name and password, you must use both the access key ID and secret access key together to authenticate your requests.    </li>
+    <br>
+
+</ol>
+<h2>The following requests are supported by this extension:</h2>
+
+<li> 1) Process File </li>
+<ol>
+     This request takes a File (only png, jpg and jpeg file) and returns the processed data in key value format.
+     Refer this link for more details about the Api which is called inside the request: <a href="https://docs.aws.amazon.com/textract/latest/dg/API_AnalyzeDocument.html">Click Here</a>
+</ol>
+
+<li> 2) Process Files </li>
+<ol>
+        Here, we can provide single or multiple files as input (Supported file type: pdf, png, jpg and jpeg) and the extension returns the list of Job Ids for corresponding file using which we can get the processed data.
+    Refer this link for more details about the Api which is called inside the request: <a href="https://docs.aws.amazon.com/textract/latest/dg/API_GetDocumentAnalysis.html">Click Here</a>
+</ol>
+
+<li> 3) Process Files For Text </li>
+<ol>
+        Here, we provide single files as an input (Supported file type: pdf, png, jpg and jpeg) and the extension returns the Job Id for corresponding file using which we can get the Text File(containing the text contents of the file).
+    Refer this link for more details about the Api which is called inside the request: <a href="https://docs.aws.amazon.com/textract/latest/dg/API_GetDocumentTextDetection.html">Click Here</a>
+
+</ol>
+
+<li> 4) Get Text File By Job Id </li>
+<ol>
+        It is used with Process Files For Text request.
+        Here, we provide the Job Id as an Input and the extension returns a Text File along with the status of the Job corresponding to the given Job Id.
+    Refer this link for more details about the Api which is called inside the request: <a href="https://docs.aws.amazon.com/textract/latest/dg/API_GetDocumentTextDetection.html">Click Here</a>
+</ol>
+
+<li> 5) Get Result By Job Id </li>
+<ol>
+        It is used with Process Files request.
+        Here, we provide the Job Id as an Input and the extension returns the processed data as key value pair along with the status of the Job corresponding to the given Job Id.
+    Refer this link for more details about the Api which is called inside the request: <a href="https://docs.aws.amazon.com/textract/latest/dg/API_GetDocumentAnalysis.html">Click Here</a>
+
+</ol>
+
+<p>
+    For Using the mentioned requests of this extension
+</p>
+<ul>
+    <li>
+        In setup page of extension,put those values and click on test save,then you are good to go.
+    </li>
+    <br>
+    <b>Voila !</b>
+
+    <br>
+
+
+    <li>Now you are good to connect with  <b>Aws Textract</b> and perform its various operations</li>
+</ul>
+
+
+
+</body>
+</html>
