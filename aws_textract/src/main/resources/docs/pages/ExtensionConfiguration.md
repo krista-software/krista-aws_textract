@@ -10,7 +10,7 @@ The following parameters are required to configure the AWS Textract Extension:
 
 | Parameter | Type | Required | Description | Example |
 |-----------|------|----------|-------------|---------|
-| Access Key | Text | Yes | AWS IAM Access Key ID for authentication | "AKIAIOSFODNN7EXAMPLE" |
+| Access Key | Text | Yes | AWS IAM Access Key ID for authentication | "REDACTED_SECRET" |
 | Secret Key | Text | Yes | AWS IAM Secret Access Key for authentication | "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" |
 
 ## Step-by-Step Setup
